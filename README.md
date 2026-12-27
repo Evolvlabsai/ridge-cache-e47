@@ -1,7 +1,7 @@
 # ridge-cache-e47
 
-This repository hosts compiled content packs for use by the game. The game selects a compatible release for the device and checks the files before installation.
+Versioned binary files.
 
-[View releases](https://github.com/Evolvlabsai/ridge-cache-e47/releases)
+[Releases](https://github.com/Evolvlabsai/ridge-cache-e47/releases)
 
-Each published pack targets one platform and content revision. Release notes list the file size in bytes and SHA-256 checksum. The automatically generated source archives do not contain the packs.
+Each file is for one platform and one revision. Release notes list the size in bytes and the SHA-256 checksum. The automatically generated source archives do not contain these files.
